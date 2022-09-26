@@ -1,10 +1,10 @@
 Folgende Übungen soll dir dabei helfen dich mit den wichtigsten Befehlen vertraut zu machen mit denen du dich z.b. zwischen verschiedenen Verzeichnissen bewegen kannst oder auch Dateien und Ordner erstellen, verschieben und löschen kannst.
 
 ### Struktur
-Im dem per `Git` kopierten Verzeichnis `vk21HM` befindet sich für jede Übungsaufgabe ein eigenes Unterverzeichnis. Für die folgenden Übungen befinden sich alle relevanten Dateien und Ordner in dem Verzeichnis `aufgabe1`. Das Verzeichnis hat folgende Struktur:
+Im dem per `Git` kopierten Verzeichnis `vk22HM` befindet sich für jede Übungsaufgabe ein eigenes Unterverzeichnis. Für die folgenden Übungen befinden sich alle relevanten Dateien und Ordner in dem Verzeichnis `aufgabe1`. Das Verzeichnis hat folgende Struktur:
 
 ```
-vk21HM/aufgabe1
+vk22HM/aufgabe1
 ├── ordner1
 ├── ordner2
 ├── ordner3
@@ -34,7 +34,7 @@ In der vorherigen Aufgabe bist du in ein Verzeichnis gewechselt, welches vier Or
 ### Übung 3
 Verwende einen der in Übung 1 beschriebenen Befehle um die vier Verzeichnisse der vorherigen Übung (`lesen`,  `erstellen`, `schreiben`, `loeschen`) gleichmäßig in die Ordner des Überverzeichnisses aufzuteilen (Hinweis: Dafür wird derselbe Befehl mit unterschiedlichen Argumenten mehrmals aufgerufen). Die Struktur des Verzeichnisses könnte dann beispielsweise so aussehen: 
 ```
-vk21HM/aufgabe1
+vk22HM/aufgabe1
 ├── ordner1
 │   └── schreiben
 ├── ordner2
