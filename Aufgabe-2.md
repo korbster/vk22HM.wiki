@@ -74,7 +74,7 @@ nächsten 3 Aufgaben arbeiten wir nur mit dieser Datei. Mit dem Befehl `sort` is
 Alphabetisch zu sortieren. In `sort` gibt es auch die Möglichkeit Zeilen nicht nur nach dem ersten 
 Zeichen zu sortieren sondern auch basierend auf Spalten. 
 
-- [ ] Schau dir nochmal die man page für `sort` an und such vor allen nach den Optionen `-k` und `-t`
+- [ ] Schau dir nochmal die man page für `sort` an und such vor allen nach den Optionen `-k`, `-t` und `-g`
 - [ ] Sortiere nun die Datei `olympia.csv` nach der Spalte `gesamt` und gib aus an welchem Tag und Uhrzeit 
       im Olympia Park am meisten los war. 
 - [ ] Verbinde filtern und sortieren: Um Welche Uhrzeit war am 18.08.2021 am meisten los.
