@@ -1,7 +1,7 @@
 
 In dieser Übung verwenden wir die Kommandozeile um uns einen Überblick über größeren Dateien zu 
 verschaffen. Wir verwenden hier die Datei `aufgabe2/rad20210815min.csv` aus dem Git-Repo. Hierbei
-handelt es sich um Messdaten von Fahrrad-Zählstellen in München. Die Original Quelle findest du [hier](https://www.opengov-muenchen.de/dataset/daten-der-raddauerzaehlstellen-muenchen-august-2021)[1].
+handelt es sich um Messdaten von Fahrrad-Zählstellen in München. Die Original Quelle findest du [hier](https://www.opengov-muenchen.de/dataset/daten-der-raddauerzaehlstellen-muenchen-august-2021) [1].
 Die Datei wurde minimal angepasst um ein paar der kommenden Filter Befehle zu vereinfachen. 
 
 ### Befehle
