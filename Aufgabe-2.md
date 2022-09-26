@@ -59,7 +59,7 @@ auszugeben die eine bestimmte Zeichenfolge enthalten. Eines der Tools im
 Terminal hierfür is `grep`. Man kan `grep` direkt über `grep [OPTION] PATTERN [FILE ...]` 
 (alles in `[]` ist optional) aufrufen. Alternativ kann man den Output eines
 anderen Befehls über eine Pipe nach `grep` umleiten: `foo | bar | grep  PATTERN
-| baz > output.txt. Man kann auch mehrere `grep` aufrufe hintereinander schalten.
+| baz > output.txt`. Man kann auch mehrere `grep` aufrufe hintereinander schalten.
 
 - [ ] Verwende Grep und such nach dem Pattern `"Olympia"` in der Datei `rad.csv`
 - [ ] Füge zu dem vorherigen Befehle die Option `-n` hinzu um dir die Zeilennummer auszugeben
