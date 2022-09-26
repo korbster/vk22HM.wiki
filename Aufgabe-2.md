@@ -12,7 +12,7 @@ Mach dich wieder folgenden Befehlen vertraut in dem du die man pages kurz überf
 - `head`
 - `wc`
 - `grep` - Hinweis: Sehr mächtiges Tool! Wir verwenden hier nur Text-Matching
-  und keine komplexen RegEx (Reguläre Ausdrücke). Mehr infos [hier][2]  oder im großen weiten Internet.
+  und keine komplexen RegEx (Reguläre Ausdrücke). Mehr infos [hier](https://regexr.com/) [2]  oder im großen weiten Internet.
 - `sort`
 -  `|`, `>`, `>>` - Hinweis: shell-buildin wie `cd`
 - `cut`
