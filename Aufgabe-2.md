@@ -61,10 +61,10 @@ Terminal hierfür is `grep`. Man kan `grep` direkt über `grep [OPTION] PATTERN 
 anderen Befehls über eine Pipe nach `grep` umleiten: `foo | bar | grep  PATTERN
 | baz > output.txt. Man kann auch mehrere `grep` aufrufe hintereinander schalten.
 
-- [ ] Verwende Grep und such nach dem Pattern `"Olympia"` in der Datei `data.csv`
+- [ ] Verwende Grep und such nach dem Pattern `"Olympia"` in der Datei `rad.csv`
 - [ ] Füge zu dem vorherigen Befehle die Option `-n` hinzu um dir die Zeilennummer auszugeben
       in der ein Match gefunden wurde. 
-- [ ] Extrahiere jetzt alle Zeilen aus `data.csv` die `"Olympia"` enthalten schreib diese in eine neue Datei mit
+- [ ] Extrahiere jetzt alle Zeilen aus `rad.csv` die `"Olympia"` enthalten schreib diese in eine neue Datei mit
       dem Namen `olympia.csv`. Hinweis: Stell sicher das du hier **nicht** mehr die Option `-n` verwendest.
 
 ### Übung 3 (Sortieren):
