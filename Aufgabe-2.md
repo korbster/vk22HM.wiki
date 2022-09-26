@@ -81,16 +81,16 @@ Zeichen zu sortieren sondern auch basierend auf Spalten.
 
 ### Übung 4  Zusatz
 
-Schau dir folgenden Befehl an und überlege dir war der Befehl macht bevor du ihn ausführst. `cut rad.csv | cut -d , -f 4 | uniq` 
-Wenn du dir nicht sicher bist führe die Befehle nacheinander aus und schau die die man pages der Befehle an.
+Schau dir folgenden Befehl an und überlege dir was der Befehl macht bevor du ihn ausführst. `cut rad.csv | cut -d , -f 4 | uniq` 
+Wenn du dir nicht sicher bist führe die Befehle nacheinander aus und schau dir die man pages der Befehle an.
 
 ```
-cut rad.csv
-cut rad.csv | cut -d , -f 4
-cut rad.csv | cut -d , -f 4 | uniq
+cat rad.csv
+cat rad.csv | cut -d , -f 4
+cat rad.csv | cut -d , -f 4 | uniq
 ```
 
-- [ ] Mit der Information welche anderen Messtellen es gibt kannst du die vorherigen aufgaben mit einer anderen Messstelle 
+- [ ] Mit der Information welche anderen Messtellen es gibt, kannst du die vorherigen Aufgaben mit einer anderen Messstelle 
 wiederholen.
 
 
