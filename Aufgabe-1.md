@@ -22,7 +22,7 @@ Mach dich mit den folgenden Befehlen vertraut. Nutze dafür den dir bereits beka
 - [ ] `nano`
 - [ ] `mv`
 
-In dem Verzeichnis `vk22HM/aufgabe1` befinden sich verschiedene Unterverzeichnisse (siehe Struktur oben). Einige davon sind leer und können ignoriert werden. Verwende den Befehl `cd` um dich in dieses Verzeichnis zu bewegen. Mithilfe von `pwd` kannst du dir den absoluten Pfad des Verzeichnisses anzeigen lassen, in dem du dich aktuell befindest. Dieser sollte für alle kommenden Übungen folgendermaßen aussehen `/home/<user_id>/vk21HM/aufgabe1`. Desweiteren kannst du mithilfe von `ls` die Namen alle Ordner und Dateien des aktuellen Verzeichnisses anzeigen lassen.
+In dem Verzeichnis `vk22HM/aufgabe1` befinden sich verschiedene Unterverzeichnisse (siehe Struktur oben). Einige davon sind leer und können ignoriert werden. Verwende den Befehl `cd` um dich in dieses Verzeichnis zu bewegen. Mithilfe von `pwd` kannst du dir den absoluten Pfad des Verzeichnisses anzeigen lassen, in dem du dich aktuell befindest. Dieser sollte für alle kommenden Übungen folgendermaßen aussehen `/home/<user_id>/vk22HM/aufgabe1`. Desweiteren kannst du mithilfe von `ls` die Namen alle Ordner und Dateien des aktuellen Verzeichnisses anzeigen lassen.
 
 ### Übung 2
 In der vorherigen Aufgabe bist du in ein Verzeichnis gewechselt, welches vier Ordner beinhaltet. Bewege dich in die einzelnen Verzeichnisse hinein und finde das Verzeichnis mit den folgenden Ordnern: `erstellen`,  `lesen`, `schreiben`, `loeschen`.
